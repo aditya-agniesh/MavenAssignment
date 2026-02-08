@@ -1,0 +1,53 @@
+Question 2
+
+    Repository URL:
+    https://repo.maven.apache.org/maven2
+
+    Documentation:
+    https://maven.apache.org/repositories/central.html
+
+Question 3:
+
+    Repository URL:
+    https://repo.spring.io/milestone
+
+    Documentation:
+    https://docs.spring.io/spring-framework/reference/overview.html
+    https://repo.spring.io/
+
+    Spring Web Dependency
+
+    GroupId: org.springframework
+    ArtifactId: spring-web
+    Version: 6.1.0-M1
+
+    Documentation:
+    https://docs.spring.io/spring-framework/docs/current/reference/html/web.html
+
+
+Question 4:
+     Maven Compiler Plugin
+    Plugin:
+    org.apache.maven.plugins:maven-compiler-plugin
+
+    Documentation:
+    https://maven.apache.org/plugins/maven-compiler-plugin/
+
+    Used for:
+    Setting Java source and target compatibility (Java 21)
+
+    Maven JAR Plugin
+    Plugin:
+    org.apache.maven.plugins:maven-jar-plugin
+
+    Documentation:
+    https://maven.apache.org/plugins/maven-jar-plugin/
+
+    Used for:
+    Creating executable JAR files with a Main-Class entry in MANIFEST.MF
+
+Question 5:
+     compile – Dependency is required during compilation, testing, and runtime and is included in the final artifact.
+     provided – Dependency is required for compilation but is expected to be provided by the runtime environment and not packaged.
+     test – Dependency is required only for testing and is not available during compilation or runtime.
+     runtime – Dependency is not needed for compilation but is required when the application runs and is included in the artifact.
